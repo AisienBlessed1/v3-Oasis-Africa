@@ -1,0 +1,8 @@
+{
+  "name": "Remix Oasis Africa — Advanced Wound Care Initiative",
+  "description": "Preserving Limbs. Restoring Lives. Transforming Africa. A proposed nonprofit humanitarian healthcare initiative advancing specialized wound care, limb preservation, clinical education, and community outreach across Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

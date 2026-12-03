@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Source Serif 4", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-forest-950: #06291A;
+  --color-forest-900: #0B462D;
+  --color-forest-800: #11583A;
+  --color-forest-700: #186F4B;
+  --color-forest-100: #E8F0EC;
+  --color-forest-50: #F4F7F5;
+
+  --color-gold-600: #9C7214;
+  --color-gold-500: #C29124;
+  --color-gold-400: #E2B340;
+  --color-gold-100: #FBF4E1;
+
+  --color-ink-900: #141B17;
+  --color-ink-700: #36423B;
+  --color-ink-500: #5B6860;
+  --color-ink-200: #D8E0DB;
+  --color-canvas: #FCFDFC;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: var(--color-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-500);
+    outline-offset: 2px;
+  }
+}
